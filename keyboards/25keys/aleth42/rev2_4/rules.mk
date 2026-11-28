@@ -15,3 +15,5 @@ endif
 
 SRC += ../common/os_key_mapping.c
 # SRC += keymaps/default/vim.c
+
+SRC += keymaps/default/raw_hid.c
